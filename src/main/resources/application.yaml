@@ -1,0 +1,43 @@
+spring:
+  application:
+    name: rawafed
+
+  datasource:
+    url: jdbc:postgresql://localhost:1234/employee_management_system
+    username: postgres
+    password: root
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+    show-sql: true
+
+    properties:
+      hibernate:
+        format_sql: true
+
+server:
+  error:
+    include-message: always
+
+springdoc:
+  api-docs:
+    path: /api-docs
+
+  swagger-ui:
+    path: /swagger-ui.html
+
+
+logging:
+  level:
+    root: INFO
+    org.springframework.web: INFO
+    org.hibernate.SQL: DEBUG
+
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} - %msg%n"
+
+jwt:
+  secret: amr-fawzi-30-5-2000-super-secret-key-rawafed-tech-assignment-task
+  expiration: 86400000
